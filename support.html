@@ -33,7 +33,7 @@
 <main>
   <h1>Support</h1>
   <p class="lede">Most problems have a quick fix below. If yours doesn’t, email <!--email_off--><a href="mailto:support@getsill.app">support@getsill.app</a><!--/email_off-->. Say which Mac and which iPhone or iPad you use, their system versions, and what happened.</p>
-  <p>Sill’s versions help too. Your iPhone or iPad shows its version at the bottom of the screen that lists your Macs, and at the bottom of the settings panel while you stream; touch and hold it to copy it. Your Mac shows its version at the bottom of Sill’s Settings, under General.</p>
+  <p>Sill’s versions help too. Your iPhone or iPad shows its version at the bottom of the screen that lists your Macs, and at the end of Settings while you stream; touch and hold it to copy it. Your Mac shows its version at the bottom of Sill’s Settings, under General.</p>
   <p>You can also report a problem on <a href="https://github.com/Saffsanity/sill/issues">GitHub</a>.</p>
   <p>Need Sill for Mac? <a href="download.html">Download it here</a>.</p>
 
@@ -54,7 +54,7 @@
   <h2 id="black-picture">The picture is black</h2>
   <p>If your Mac’s windows show black on your iPhone or iPad, thumbnails too, your Mac’s display is probably asleep: macOS draws nothing new while it is. Wake it at your Mac with a key or the mouse, and the picture comes back.</p>
   <p>To use Sill from another room, keep the display on longer: on your Mac, open System Settings › Lock Screen and choose when the display turns off when inactive. To keep your Mac itself awake, stop it from sleeping by itself in System Settings › Energy (Energy Saver on macOS 14), or Battery on a laptop.</p>
-  <p>Sill for Mac wakes your Mac’s display when your iPhone or iPad connects, and keeps it on while you use your Mac from the device, the way using your Mac does. Left alone, the display turns off by your Mac’s own setting and the picture goes black. To wake it again, move the pointer, scroll, or press the Command key on a keyboard attached to your iPhone or iPad; Shift alone doesn’t reach your Mac. Sill can’t wake a Mac that’s asleep, or turn on the display of a laptop with its lid closed.</p>
+  <p>Sill for Mac wakes your Mac’s display when your iPhone or iPad connects, and keeps it on while you use your Mac from the device, the way using your Mac does. Left alone, the display turns off by your Mac’s own setting and the picture goes black. To wake it again, move the pointer, scroll, or press the Command key on a keyboard attached to your iPhone or iPad; Shift alone doesn’t reach your Mac. Sill can’t wake a Mac that’s asleep, or turn on the display of a laptop with its lid closed: a Mac with no working screen gets <a href="#no-screen">a display of Sill’s own</a> instead.</p>
   <h2 id="locked">Your Mac is locked</h2>
   <p>While your Mac is locked, Sill shows none of it on your iPhone or iPad: the picture is your Mac’s own lock screen, and the Apps list, your Mac’s menus, its sound and the clipboard wait. Unlock your Mac and its windows come back. While your Mac is at its login window or switched to another user, Sill shows “Another user started controlling this Mac. Log in to your account to reactivate screen sharing with Sill.” Nothing you tap or type on your iPhone or iPad reaches your Mac until you log in on it.</p>
   <p>If your Mac starts with another account on its screen, or you switch to another user and still want to see your own, turn on Show this account while another user is on the screen in Sill’s Settings › Devices on your Mac. Your iPhone or iPad then shows your account’s own desktop and windows, with a note that it isn’t what your Mac’s screen shows. Taps and keys reach it only once your account is back on the screen; its sound and the clipboard wait too.</p>
@@ -67,17 +67,27 @@
   <p>With a keyboard attached to your iPhone or iPad, such as a Magic Keyboard, what you type goes to your Mac as soon as its picture shows, Esc and shortcuts included. You don’t need the Keyboard button. It brings up your device’s keyboard bar, and from there the on-screen keyboard. While Sill’s settings, the Apps list or the tour is open, your keys stay with it, so Esc closes the settings or skips the tour.</p>
   <p>Over the picture, two fingers on the trackpad scroll the window under the pointer, and so does a mouse’s scroll wheel.</p>
   <p>In Terminal, iTerm2 and other terminal apps on your Mac, Control-[ types the same as Esc.</p>
+  <p>To keep ctrl, opt, cmd or shift on without holding it, turn on Hold to Lock Modifiers under Keys in Settings on your iPhone or iPad. Then touch and hold one of those keys in Sill’s key row for a second: a small lock shows on it, and it stays on until you tap it again, so cmd held once and z typed three times is three undos.</p>
+  <p>On iPhone, turn on Arrow Keys under Keys in Settings, and the key row scrolls sideways to the four arrows. Held upright, the key row stays above whichever keyboard comes up, even one taller than Apple’s own; Hide Thumbnails While Typing, under This iPhone, puts the window thumbnails away while the keyboard is up.</p>
+  <p>When you run Sill for iPad on a Mac, what you type goes to the Mac you stream right away, and so do ⌘W, ⌘C, ⌘V and the other ⌘ shortcuts, instead of Sill’s own menus (⌘Q still quits Sill). To keep those shortcuts for Sill, turn off Send ⌘ Shortcuts to … (it names your Mac) under Keys in Settings.</p>
   <p>To type in Chinese, Japanese, Korean or another language whose input method composes text, use the keyboards you set up on your iPhone or iPad in Settings › General › Keyboard. You compose and pick from the candidates on your device, and what you pick is typed on your Mac. Dictation types on your Mac too, in the languages you set up for it. With keyboards in two or more languages, Control-Space switches between them on your device; with one, it goes to your Mac.</p>
 
   <h2 id="scrolling">Scrolling the other way</h2>
-  <p>Dragging a finger over the picture scrolls what’s under it the way your finger moves, as it does on your iPhone or iPad, and so do two fingers on the trackpad below the picture when you hold the device upright. To turn both around, turn on Reverse Scrolling under This iPad (This iPhone on iPhone) in the settings panel on your iPhone or iPad. A trackpad or mouse connected to your iPad keeps scrolling the way its Natural Scrolling setting says, in Settings on your iPad.</p>
+  <p>Dragging a finger over the picture scrolls what’s under it the way your finger moves, as it does on your iPhone or iPad, and so do two fingers on the trackpad below the picture when you hold the device upright. To turn both around, turn on Reverse Scrolling under This iPad (This iPhone on iPhone) in Settings on your iPhone or iPad. A trackpad or mouse connected to your iPad keeps scrolling the way its Natural Scrolling setting says, in Settings on your iPad.</p>
   <p>Pinch the picture with two fingers to zoom it, up to five times, around the point between your fingers. While it’s zoomed, two fingers move it and one finger still taps, clicks and scrolls on your Mac, on what you see under it. Pinch all the way out to see the whole picture again. Zooming happens on your iPhone or iPad only: your Mac’s window stays as it is.</p>
+  <p>To pinch the app under your fingers instead, as your Mac’s trackpad would, choose Zoom on … (it names your Mac) for Pinch under This iPad (This iPhone on iPhone) in Settings, and turn on Rotate on … under it to turn things with two fingers too. Zoom Picture goes back to zooming Sill’s picture. Pinching on your Mac needs Sill 0.7 or later on both.</p>
+  <h2 id="touch-mode">Using the whole picture as a trackpad</h2>
+  <p>Tapping the picture clicks where you tap. To use the whole picture as your Mac’s trackpad instead, choose Trackpad for Touch Mode under This iPad (This iPhone on iPhone) in Settings on your iPhone or iPad. Then drag to move the pointer, tap to click, tap with two fingers to right-click, touch and hold then drag to drag, and drag two fingers to scroll. Three-finger swipes and pinches work as before. In Trackpad mode a two-finger pinch doesn’t zoom the picture. Apple Pencil, and a trackpad or mouse connected to your iPad, still click where they point. Choose Direct Touch to go back.</p>
+
   <h2 id="window-controls">Closing, minimizing or moving a window</h2>
-  <p>Touch and hold a window’s thumbnail in Sill’s bar: after half a second, its close, minimize and full-screen buttons show beside it. Keep holding and drag to move the thumbnail to another place in the bar. To hold longer or shorter, from 0.2 to 2 seconds, use Hold to Show Window Controls under This iPad (This iPhone on iPhone) in the settings panel on your iPhone or iPad.</p>
+  <p>Touch and hold a window’s thumbnail in Sill’s bar: after half a second, its close, minimize and full-screen buttons show beside it. Keep holding and drag to move the thumbnail to another place in the bar. To hold longer or shorter, from 0.2 to 2 seconds, use Hold to Show Window Controls under This iPad (This iPhone on iPhone) in Settings on your iPhone or iPad.</p>
+
+  <h2 id="drag">Dragging with your finger on the picture</h2>
+  <p>To drag on your Mac with your finger, such as a window by its title bar, a slider or a selection of text, touch and hold the picture a moment, then move your finger: what’s under it moves with your finger until you lift it. To right-click, touch and hold, then lift your finger without moving it: the right-click happens as you lift. To have touching and holding right-click at once instead, while your finger is still down, turn off Hold, Then Drag under This iPad (This iPhone on iPhone) in Settings on your iPhone or iPad.</p>
 
   <h2 id="tour">The tour of Sill’s controls</h2>
-  <p>The first time your iPhone or iPad shows your Mac’s picture, if you leave it alone for a second, a short tour points out Sill’s controls one at a time. Skip ends it. Take the Tour, at the bottom of the settings panel, shows it again whenever you like.</p>
-  <p>After an update that adds controls, the tour shows once more, with what’s new marked New, even if you skipped it before.</p>
+  <p>The first time your iPhone or iPad shows your Mac’s picture, if you leave it alone for a second, a short tour points out Sill’s controls one part of the screen at a time: the picture, the bar, Settings, and held upright the keys and the trackpad. Skip ends it. Take the Tour, at the end of Settings, shows it again whenever you like.</p>
+  <p>After an update that adds features, What’s New shows once instead of the tour: one card with what the update adds and where to turn each feature on, even if you skipped the tour before. What’s New, under Take the Tour, shows it again.</p>
 
   <h2 id="mac-not-listed">Your Mac isn’t listed</h2>
   <ul>
@@ -117,7 +127,7 @@
   <h2 id="direct-wireless">Direct Wireless Connection</h2>
   <p>Direct Wireless Connection lets an iPhone or iPad near your Mac connect without a shared Wi-Fi network, the way AirDrop does.</p>
   <ul>
-    <li>Turn it on in the Sill menu on your Mac, or in Sill’s settings under General. An iPhone or iPad you paired can also turn it on or off in its settings panel<!-- Remote Access: take this out for a release without Remote Access. -->, but not while it’s connected through Remote Access<!-- /Remote Access -->.</li>
+    <li>Turn it on in the Sill menu on your Mac, or in Sill’s settings under General. An iPhone or iPad you paired can also turn it on or off in its Settings<!-- Remote Access: take this out for a release without Remote Access. -->, but not while it’s connected through Remote Access<!-- /Remote Access -->.</li>
     <li>If nothing is listed on your iPhone or iPad, tap Search Nearby. Your Mac then shows as Direct.<!-- Remote Access: take this out for a release without Remote Access. --> An iPhone or iPad you already paired lists your Mac as Remote instead, with no Search Nearby: it looks for your Mac nearby by itself only if Direct Wireless Connection was on the last time the two connected on the same network or over a USB cable (a connection through a VPN doesn’t count). If it wasn’t, connect them once over a USB cable while it’s on, then unplug.<!-- /Remote Access --></li>
     <li>Leave it off when your devices share a network. While it’s on, the Wi-Fi on your Mac keeps stepping away from its network, and streams over Wi-Fi can stutter.</li>
     <li>While it’s on, anyone nearby with Sill can find your Mac. Only devices you paired can connect, unless you turn off Require pairing.</li>
@@ -147,6 +157,18 @@
   <h2 id="screens">More than one screen on your Mac</h2>
   <p>On a Mac with more than one screen, tap Desktop while it shows to step to the next screen, starting from your main one. The button shows which screen is up: Desktop 1 is your main screen, the one with the menu bar, then each screen to its right as they sit in System Settings › Displays, and the dots under it show how many there are. Sill keeps the screen you chose while your iPhone or iPad is connected, and for half a minute after, so a reconnect comes back to it. While your Mac is locked, the Desktop shows your main screen, and the screen you chose comes back once it’s unlocked. Update Sill on both to step through your screens: with an older Sill on either side, the Desktop shows one screen.</p>
 
+  <h2 id="virtual-desktop">A desktop of its own for your iPhone or iPad</h2>
+  <p>Sill for Mac can give your iPhone or iPad a desktop of its own, the Virtual Desktop: a screen only your devices see, after your Mac’s own screens. Turn on Add a desktop for your devices in Sill’s Settings › Displays on your Mac, or Virtual Desktop in Settings on an iPhone or iPad you paired, then tap Desktop until it shows. While it shows, an app you pick from Apps opens on it, and a window brought over from your Mac’s screen goes back where it was when the Virtual Desktop goes; turn off Open apps on the Virtual Desktop to have Apps show the app’s window as before.</p>
+  <ul>
+    <li>It is your device’s size and refresh rate, and it follows your device as it turns and as Full Screen goes on or off. To choose another size, use Resolution and Refresh Rate under it in Sill’s Settings › Displays: your main display’s size, a size from the list, or one of your own, up to 120 Hz.</li>
+    <li>It goes 5 seconds after no device shows it, or 30 seconds if you choose so under Keep it after no device shows it. Windows on it then move to your Mac’s screens.</li>
+    <li>With two devices on it at once, it takes the size of the one that came to it last, and the other shows it with bars.</li>
+    <li>It is off unless you turn it on, and it needs Sill for Mac 0.7 or later.</li>
+  </ul>
+
+  <h2 id="no-screen">A Mac with no screen</h2>
+  <p>When your Mac has no working screen, a MacBook with its lid closed and nothing attached or a Mac mini with no monitor, Sill for Mac gives it a display of its own when your iPhone or iPad shows the Desktop, the size of your device. You see the login screen and can type your password. The display stays after your device disconnects, with any windows you left on it, until a real screen works again or you quit Sill for Mac. To turn it off, open Sill’s Settings › Displays on your Mac and turn off Make a display when this Mac has no screen.</p>
+
   <h2 id="window-size">A window on your Mac changed size</h2>
   <p>When you change the text size with Aa on your iPhone or iPad, Sill resizes the window you’re using on your Mac to fit your device, unless Virtual Display is on, and keeps it at that size while you use it. When you switch to another window or to the Desktop, disconnect, or quit Sill, the window goes back to the size and place it had. With more than one device connected, it goes back when the last one disconnects.</p>
   <p>Aa starts at Off, which leaves the window as it is. Slide Aa all the way to the left, to Off, and the window goes back to its own size and place right away. While the window is on Sill’s virtual display (Virtual Display on), Aa has no Off: there the window always fits your device. Aa sizes a window, so it’s dimmed while the Desktop is showing.</p>
@@ -157,10 +179,12 @@
   </ul>
 
   <h2 id="clipboard">Copy and paste between your Mac and your iPhone or iPad</h2>
-  <p>While Share Clipboard is on, text you copy on your Mac while your iPhone or iPad is connected is ready to paste on the device. To paste on your Mac what you copied on your iPhone or iPad, come back to Sill and tap Paste, on the note by Sill’s bar or in the settings panel: the text goes where your Mac’s cursor is, as if you had pressed ⌘V there. If you’d rather press ⌘V yourself, turn off Paste on … Right Away (the switch names your Mac), under Share Clipboard in the settings panel: Paste then only puts the text on your Mac’s clipboard. Sill never reads your iPhone or iPad’s clipboard by itself.</p>
+  <p>While Share Clipboard is on, text you copy on your Mac while your iPhone or iPad is connected is ready to paste on the device. To paste on your Mac what you copied on your iPhone or iPad, come back to Sill and tap Paste, on the note by Sill’s bar or in Settings: the text goes where your Mac’s cursor is, as if you had pressed ⌘V there. If you’d rather press ⌘V yourself, turn off Paste on … Right Away (the switch names your Mac), under Share Clipboard in Settings: Paste then only puts the text on your Mac’s clipboard. Sill never reads your iPhone or iPad’s clipboard by itself.</p>
+  <p>Images go too once you turn on Include Images, under Paste on … Right Away in Settings: an image you copy on your Mac, a screenshot say, is ready to paste on the device, and Paste sends an image you copied there. Include images, under Share clipboard with devices on your Mac, is on unless you turn it off.</p>
   <ul>
-    <li>Both apps have the switch: Share clipboard with devices in Sill’s Settings › General on your Mac, and Share Clipboard in the settings panel on your iPhone or iPad.</li>
-    <li>Only text goes, up to 256 KB at a time, and only what you copy while a device is connected. Text that came to your Mac from another of your devices through Universal Clipboard stays on your Mac; a password manager’s copies go like any other.</li>
+    <li>Both apps have the switch: Share clipboard with devices in Sill’s Settings › General on your Mac, and Share Clipboard in Settings on your iPhone or iPad.</li>
+    <li>Text goes up to 256 KB at a time, and only what you copy while a device is connected. Text that came to your Mac from another of your devices through Universal Clipboard stays on your Mac; a password manager’s copies go like any other.</li>
+    <li>An image goes up to 8 MB, 2 MB away from home (a bigger one is made smaller to fit), and takes a moment to arrive: your Mac’s picture waits for it. Images need this version of Sill on both your Mac and your device; with an older one only text goes. A copy of files in the Finder doesn’t go.</li>
     <li>Text from your Mac stays on your iPhone or iPad’s clipboard for 10 minutes.</li>
     <li>Paste presses ⌘ with the key that is V on a U.S. keyboard. If your Mac uses a keyboard layout that puts V somewhere else for shortcuts, such as Dvorak, turn off Paste on … Right Away and press ⌘V yourself.</li>
     <li>If nothing arrives, update Sill on both: an older Sill on either side doesn’t share the clipboard.</li>
@@ -168,11 +192,11 @@
   </ul>
 
   <h2 id="sound">Sound from your Mac (beta)</h2>
-  <p>Sound is a beta, on by default. To turn it off or on: on your Mac, choose Send Audio (Beta) in the Sill menu, or in Sill’s Settings › Streaming; or on your iPhone or iPad, Send Audio in Sill’s settings panel. Either way it is on or off for every connected iPhone or iPad, which plays the sound of what it shows, the window’s app or every app for the Desktop, a moment behind the picture, and your Mac keeps playing it too. To silence it on one device, turn on Mute in that device’s settings panel. It plays when your iPhone or iPad is set to silent, as a video does, and unplugging headphones mutes it. AirPods and other Bluetooth headphones add a delay of their own, about a fifth of a second, so the sound trails the picture a little more. If you hear nothing, update Sill on both: an older Sill on either side has no sound.</p>
+  <p>Sound is a beta, on by default. To turn it off or on: on your Mac, choose Send Audio (Beta) in the Sill menu, or in Sill’s Settings › Streaming; or on your iPhone or iPad, Send Audio in Sill’s Settings. Either way it is on or off for every connected iPhone or iPad, which plays the sound of what it shows, the window’s app or every app for the Desktop, a moment behind the picture, and your Mac keeps playing it too. To silence it on one device, turn on Mute in that device’s Settings. It plays when your iPhone or iPad is set to silent, as a video does, and unplugging headphones mutes it. AirPods and other Bluetooth headphones add a delay of their own, about a fifth of a second, so the sound trails the picture a little more. If you hear nothing, update Sill on both: an older Sill on either side has no sound.</p>
 
   <h2 id="stutter">The picture stutters or lags</h2>
   <ul>
-    <li>Pick a lower Quality in the settings panel on your iPhone or iPad, or in the Sill menu on your Mac.<!-- Remote Access: take this sentence out for a release without Remote Access. --> Away from home, Sill streams at a quality of its own, which the Sill menu doesn’t change: lower it in the settings panel on your iPhone or iPad, tap the quality it suggests when the connection can’t keep up, or set it in Sill’s Settings › Streaming under Away from home.<!-- /Remote Access --></li>
+    <li>Pick a lower Quality in Settings on your iPhone or iPad, or in the Sill menu on your Mac.<!-- Remote Access: take this sentence out for a release without Remote Access. --> Away from home, Sill streams at a quality of its own, which the Sill menu doesn’t change: lower it in Settings on your iPhone or iPad, tap the quality it suggests when the connection can’t keep up, or set it in Sill’s Settings › Streaming under Away from home.<!-- /Remote Access --></li>
     <li>Use a USB cable, or 5 GHz Wi-Fi.</li>
     <li>Turn off Direct Wireless Connection if you don’t need it.</li>
   </ul>
@@ -186,9 +210,10 @@
     <li>The Desktop keeps the usual layout, with the thumbnails: your Mac’s screen keeps its shape, so a taller picture would only add black below it.</li>
     <li>On iPhone Duo, Larger Picture isn’t there: the cover display keeps its layout. With Display Zoom on, some iPhones have no room for a larger picture, and it isn’t there either.</li>
   </ul>
+  <p>You can also pinch the picture to zoom it. To have a zoomed picture follow the pointer, turn on Follow the Pointer under This iPhone (This iPad on iPad) in Settings: moving the pointer with the trackpad near an edge of the picture then moves the picture to keep the pointer in view, and zooming in slows the trackpad’s pointer movement in proportion, for finer control.</p>
 
   <h2 id="full-screen">Hiding Sill’s controls</h2>
-  <p>To give your Mac’s picture the whole screen, open Sill’s settings panel while you stream and tap Full Screen. Sill’s controls hide, and only the picture shows. To bring them back, swipe in from the left edge of the screen, or shake your iPhone or iPad: Shake to Show Controls is under Full Screen in the settings panel, and is on unless you turn it off. While the controls are hidden, a drag that starts at the left edge and goes right brings them back and doesn’t reach your Mac.</p>
+  <p>To give your Mac’s picture the whole screen, open Settings while you stream and tap Full Screen. Sill’s controls hide, and only the picture shows. To bring them back, swipe in from the left edge of the screen, or shake your iPhone or iPad: Shake to Show Controls is under Full Screen in Settings, and is on unless you turn it off. While the controls are hidden, a drag that starts at the left edge and goes right brings them back and doesn’t reach your Mac.</p>
   <ul>
     <li>The controls come back by themselves when they have something to show you: your Mac locks, the window you were using closes, or the connection can’t keep up.</li>
     <li>With a trackpad or mouse connected to your iPad, rest the pointer at the left edge for a moment. With VoiceOver, use the Show Controls action or the escape gesture.</li>
@@ -196,12 +221,38 @@
   </ul>
 
   <h2 id="picture-in-picture">Watching your Mac while you use another app</h2>
-  <p>Turn on Picture in Picture in Sill’s settings panel, under This iPad or This iPhone. When you then leave Sill while your Mac’s picture shows, the picture keeps playing in a small window over your other apps, with your Mac’s sound when Send Audio is on. Tap the window’s button to come back to Sill.</p>
+  <p>Turn on Picture in Picture in Sill’s Settings, under This iPad or This iPhone. When you then leave Sill while your Mac’s picture shows, the picture keeps playing in a small window over your other apps, with your Mac’s sound when Send Audio is on. Tap the window’s button to come back to Sill.</p>
   <ul>
     <li>It is for watching: nothing you tap or type in other apps reaches your Mac.</li>
     <li>It is off unless you turn it on, and it needs Start PiP Automatically turned on in Settings › General › Picture in Picture on your iPhone or iPad.</li>
     <li>A picture you pause ends by itself after 10 minutes, so a paused window doesn’t keep your Mac streaming.</li>
   </ul>
+
+  <h2 id="files">Sending files and photos to your Mac</h2>
+  <p>In Settings on your iPhone or iPad, under This iPad (This iPhone), Send Files to … opens the Files picker and Send Photos to … the Photos picker (each names your Mac). You can also share a file to Sill from another app’s share sheet. Files go to Downloads › Sill on your Mac, or to the folder you chose under Share files with devices in Sill’s Settings › General there. Photos and videos go as originals.</p>
+  <ul>
+    <li>Files go straight to your Mac, encrypted, only from devices you paired, never while your Mac is locked, and never through a server. Each is marked as downloaded on your Mac, so macOS checks it before it opens.</li>
+    <li>Up to 500 files at a time. Sill leaves at least 2 GB free on your Mac.</li>
+    <li>To stop your Mac from taking files, turn off Share files with devices in Sill’s Settings › General on your Mac. It is on unless you turn it off.</li>
+    <li>Both apps need Sill 0.7 or later. Files go from your iPhone or iPad to your Mac only, for now.</li>
+  </ul>
+
+  <h2 id="recording">Recording what you stream</h2>
+  <p>In Settings on your iPhone or iPad, under This iPad (This iPhone), tap Start Recording. After a 3, 2, 1 count, a red light with the time and size shows over the picture. Tap Stop Recording at the top of Settings to finish. The video is in the Files app, in On My iPad (On My iPhone) › Sill › Sill Recordings. It is the picture your Mac sent, without Sill’s controls or the pointer, with your Mac’s sound when Send Audio and Record Sound are on. A new picture size starts a new video. The recording ends when you leave Sill, disconnect, or your device is almost full. Sill on your Mac shows in its menu that a device is recording. Deleting Sill deletes the folder: move what you keep to Photos or iCloud Drive.</p>
+
+  <h2 id="pencil">Apple Pencil</h2>
+  <p>Apple Pencil moves your Mac’s pointer and clicks where it touches, with hover on iPad models that support it. To draw with pressure and tilt in apps on your Mac that read them, turn on Pencil Pressure and Tilt under This iPad in Settings: the Pencil then reaches your Mac as a tablet pen. Under it, Ignore Fingers While Drawing (on) keeps your hand from reaching your Mac while the Pencil draws, Smooth Pencil Lines steadies slow, shaky lines, and Brush Outline While Hovering shows the drawing app’s brush outline under the Pencil as it hovers. Pressure and tilt need Sill 0.7 or later on both.</p>
+
+  <h2 id="mac-privacy">Keeping your Mac private while you use it from afar</h2>
+  <p>Two switches in Sill’s Settings › Devices on your Mac, each off unless you turn it on:</p>
+  <ul>
+    <li><strong>Darken this Mac’s screen</strong>: while an iPhone or iPad uses your Mac, every one of its displays is black and the pointer hidden, so people near it see nothing, and a key or click on your Mac locks it. Unlock it there with your password or Touch ID and its displays stay lit until every device has left. The displays come back 5 seconds after the last device leaves, or 30 if you choose, and stay dark 30 seconds after a connection drops. With Only while a device is away from home on, they go dark only for a device that connects through a VPN or over the internet. Silence this Mac’s speakers too keeps your Mac quiet while it is dark (macOS 14.2 or later); it asks for System Audio Recording, which Sill’s Settings › Permissions shows.</li>
+    <li><strong>Lock this Mac when the last device leaves</strong>: 30 seconds after your last iPhone or iPad disconnects, or 5 if you choose under Wait before locking, your Mac locks and its display goes to sleep. A connection that drops and comes back within that time doesn’t lock it. A paired device can unlock it again with your password.</li>
+  </ul>
+  <p>If your Mac’s screen stays black, press any key or click, or press Control-Command-Q, then unlock it with your password or Touch ID. If Sill has stopped answering, the screen comes back by itself within about 11 seconds.</p>
+
+  <h2 id="app-icon">Changing Sill’s icon</h2>
+  <p>In Settings on your iPhone or iPad, App Icon lists eleven icons: the original, three from Sill’s community and seven more. Tap one and confirm, and your Home Screen shows it; Original puts it back. Sill for Mac keeps the original.</p>
 
   <h2 id="log">Sending a log</h2>
   <p>A log helps with problems that aren’t listed here. On your Mac, choose Show Log… in the Sill menu, or open the Sill folder in Library/Logs in your home folder. The log lists your window names, device names and network addresses, never what you copy, so read it before you send it.</p>
