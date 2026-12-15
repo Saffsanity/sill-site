@@ -37,6 +37,13 @@
   <p>You can also report a problem on <a href="https://github.com/Saffsanity/sill/issues">GitHub</a>.</p>
   <p>Need Sill for Mac? <a href="download.html">Download it here</a>.</p>
 
+  <h2 id="requirements">Which Mac, iPhone and iPad Sill works with</h2>
+  <ul>
+    <li>Sill for Mac needs a Mac with Apple silicon or an Intel processor, on macOS 14 or later.</li>
+    <li>Sill for iPhone and iPad needs iOS 17 or iPadOS 17 or later. An iPhone or iPad that can’t update to 17 can’t install it.</li>
+    <li>Sill shows and controls a Mac only. It can’t show a Windows or Linux computer.</li>
+  </ul>
+
   <h2 id="updates">Updating Sill for Mac</h2>
   <p>From Sill for Mac 0.6.2 on: when a newer Sill for Mac is out, Sill’s Settings › General offers Update Now, and the Sill menu says so. Update Now downloads the new version from GitHub, checks it, puts it in place of the copy you have and restarts Sill. If an iPhone or iPad is connected, Sill asks first, since restarting disconnects it.</p>
   <p>To have Sill do this by itself, turn on <strong>Automatically update Sill</strong> under Check for updates automatically (it is off unless you turn it on). Sill then downloads a new version two days after it first finds it, waits until no iPhone or iPad has been connected for 5 minutes, and installs it; it never disconnects anyone. If the new version doesn’t start properly, Sill puts the one you had back and starts it, and tries again after its next daily check, two times at most.</p>
@@ -55,6 +62,14 @@
   <p>If your Mac’s windows show black on your iPhone or iPad, thumbnails too, your Mac’s display is probably asleep: macOS draws nothing new while it is. Wake it at your Mac with a key or the mouse, and the picture comes back.</p>
   <p>To use Sill from another room, keep the display on longer: on your Mac, open System Settings › Lock Screen and choose when the display turns off when inactive. To keep your Mac itself awake, stop it from sleeping by itself in System Settings › Energy (Energy Saver on macOS 14), or Battery on a laptop.</p>
   <p>Sill for Mac wakes your Mac’s display when your iPhone or iPad connects, and keeps it on while you use your Mac from the device, the way using your Mac does. Left alone, the display turns off by your Mac’s own setting and the picture goes black. To wake it again, move the pointer, scroll, or press the Command key on a keyboard attached to your iPhone or iPad; Shift alone doesn’t reach your Mac. Sill can’t wake a Mac that’s asleep, or turn on the display of a laptop with its lid closed: a Mac with no working screen gets <a href="#no-screen">a display of Sill’s own</a> instead.</p>
+
+  <h2 id="picture-stopped">The picture stops until you reopen Sill</h2>
+  <p>If your Mac’s picture stopped on your iPhone or iPad and came back only after you quit and reopened Sill for Mac, update Sill for Mac. From 0.7.0 on, when macOS stops its screen capture, Sill for Mac starts it again by itself.</p>
+  <ol>
+    <li>On your Mac, open Sill’s Settings › General.</li>
+    <li>Click Update Now. If it isn’t there, <a href="download.html">download the newest version</a>.</li>
+  </ol>
+  <p>If the Sill menu then says macOS’s screen capture isn’t answering, quit Sill and open it again.</p>
   <h2 id="locked">Your Mac is locked</h2>
   <p>While your Mac is locked, Sill shows none of it on your iPhone or iPad: the picture is your Mac’s own lock screen, and the Apps list, your Mac’s menus, its sound and the clipboard wait. Unlock your Mac and its windows come back. While your Mac is at its login window or switched to another user, Sill shows “Another user started controlling this Mac. Log in to your account to reactivate screen sharing with Sill.” Nothing you tap or type on your iPhone or iPad reaches your Mac until you log in on it.</p>
   <p>If your Mac starts with another account on its screen, or you switch to another user and still want to see your own, turn on Show this account while another user is on the screen in Sill’s Settings › Devices on your Mac. Your iPhone or iPad then shows your account’s own desktop and windows, with a note that it isn’t what your Mac’s screen shows. Taps and keys reach it only once your account is back on the screen; its sound and the clipboard wait too.</p>
@@ -71,6 +86,14 @@
   <p>On iPhone, turn on Arrow Keys under Keys in Settings, and the key row scrolls sideways to the four arrows. Held upright, the key row stays above whichever keyboard comes up, even one taller than Apple’s own; Hide Thumbnails While Typing, under This iPhone, puts the window thumbnails away while the keyboard is up.</p>
   <p>When you run Sill for iPad on a Mac, what you type goes to the Mac you stream right away, and so do ⌘W, ⌘C, ⌘V and the other ⌘ shortcuts, instead of Sill’s own menus (⌘Q still quits Sill). To keep those shortcuts for Sill, turn off Send ⌘ Shortcuts to … (it names your Mac) under Keys in Settings.</p>
   <p>To type in Chinese, Japanese, Korean or another language whose input method composes text, use the keyboards you set up on your iPhone or iPad in Settings › General › Keyboard. You compose and pick from the candidates on your device, and what you pick is typed on your Mac. Dictation types on your Mac too, in the languages you set up for it. With keyboards in two or more languages, Control-Space switches between them on your device; with one, it goes to your Mac.</p>
+
+  <h2 id="dictation">Typing on your Mac with your voice</h2>
+  <p>Your iPhone or iPad’s dictation types on your Mac.</p>
+  <ol>
+    <li>Tap the picture where you want to type, such as a text field, so your Mac’s cursor is there.</li>
+    <li>Tap the Keyboard button, then tap the microphone on your device’s keyboard, and speak.</li>
+  </ol>
+  <p>Saying “new line” presses Return on your Mac, which in a chat sends the message. If the keyboard shows no microphone, turn on Enable Dictation in Settings › General › Keyboard on your iPhone or iPad.</p>
 
   <h2 id="scrolling">Scrolling the other way</h2>
   <p>Dragging a finger over the picture scrolls what’s under it the way your finger moves, as it does on your iPhone or iPad, and so do two fingers on the trackpad below the picture when you hold the device upright. To turn both around, turn on Reverse Scrolling under This iPad (This iPhone on iPhone) in Settings on your iPhone or iPad. A trackpad or mouse connected to your iPad keeps scrolling the way its Natural Scrolling setting says, in Settings on your iPad.</p>
@@ -95,6 +118,7 @@
     <li>If your Mac restarted, Sill opens only once someone logs in to it. To have Sill open by itself then, choose Launch at Login in the Sill menu, or turn it on in Sill’s Settings › General.</li>
     <li>Your Mac may be asleep. Your iPhone or iPad then doesn’t list it, or says it isn’t answering. Wake your Mac, then tap it on your iPhone or iPad if Sill doesn’t connect by itself. Sill may not be able to wake your Mac, so while you use Sill from another room, stop your Mac from sleeping by itself in System Settings › Energy (Energy Saver on macOS 14), or Battery on a laptop.</li>
     <li>Put your Mac and your iPhone or iPad on the same Wi-Fi network. Guest networks, and many office and hotel networks, keep devices apart. There, use a USB cable or <a href="#direct-wireless">Direct Wireless Connection</a>.</li>
+    <li>At home, your router may keep devices apart too: some routers come with a setting called AP isolation, client isolation or wireless isolation turned on. Turn it off in your router’s settings, or use a USB cable.</li>
     <li>Connect your iPhone or iPad to your Mac with a USB cable. Your Mac then shows as Wired.</li>
     <li>Check that Local Network is on for Sill on both, as below.</li>
     <li class="command">If your iPhone or iPad lists your Mac but can’t connect to it, and the firewall is on in System Settings › Network › Firewall on your Mac, the firewall may be blocking Sill even though it shows Sill as allowed: it can keep one rule for Sill and another for the program inside it. To unblock that program, open Terminal on your Mac, run <code>sudo /usr/libexec/ApplicationFirewall/socketfilterfw <span class="option">--unblockapp</span> /Applications/Sill.app/Contents/MacOS/Sill</code> and enter your Mac’s password.
@@ -117,6 +141,7 @@
   <ul>
     <li><strong>Your Mac didn’t show a code.</strong> Choose Pair iPhone or iPad… in the Sill menu on your Mac, then tap your Mac again. After you click Cancel in that window, or after five wrong codes, your Mac waits 10 minutes before it opens the window for that device by itself again.</li>
     <li><strong>You use your Mac through Screen Sharing or another remote desktop app, and the code doesn’t show there.</strong> Turn on Show the pairing window to screen sharing in Sill’s Settings › Devices on your Mac; while it’s on, anyone who can see your Mac’s screen remotely can read the code.</li>
+    <li><strong>Your Mac has no monitor.</strong> Its code window opens on a screen nobody sees. Connect your iPhone or iPad to your Mac with a USB cable while your Mac is unlocked, and it pairs with no code. Or reach your Mac with Screen Sharing and turn on the switch above.</li>
     <li><strong>Your iPhone or iPad asks you to unlock your Mac.</strong> Your Mac pairs a device only while it’s unlocked.</li>
     <li><strong>Your iPhone or iPad says Update Sill beside your Mac.</strong> Your Mac has Sill for Mac 0.3.1 or earlier, from before pairing at home. Update it: <a href="download.html">download the newest version</a>, or choose the item in the Sill menu that says a newer version is available.</li>
     <li><strong>The Sill menu on your Mac says An iPhone or iPad Needs Sill Updated.</strong> An iPhone or iPad with an older Sill tried to connect. Update Sill on it.</li>
@@ -199,6 +224,7 @@
     <li>Pick a lower Quality in Settings on your iPhone or iPad, or in the Sill menu on your Mac.<!-- Remote Access: take this sentence out for a release without Remote Access. --> Away from home, Sill streams at a quality of its own, which the Sill menu doesn’t change: lower it in Settings on your iPhone or iPad, tap the quality it suggests when the connection can’t keep up, or set it in Sill’s Settings › Streaming under Away from home.<!-- /Remote Access --></li>
     <li>Use a USB cable, or 5 GHz Wi-Fi.</li>
     <li>Turn off Direct Wireless Connection if you don’t need it.</li>
+    <li>To ask less of your Mac, choose Up to 60 fps under Frame Rate and Standard under Resolution, in the Sill menu or in Sill’s Settings › Streaming on your Mac.</li>
   </ul>
 
   <h2 id="larger-picture">The picture is small on your iPhone</h2>
@@ -211,6 +237,14 @@
     <li>On iPhone Duo, Larger Picture isn’t there: the cover display keeps its layout. With Display Zoom on, some iPhones have no room for a larger picture, and it isn’t there either.</li>
   </ul>
   <p>You can also pinch the picture to zoom it. To have a zoomed picture follow the pointer, turn on Follow the Pointer under This iPhone (This iPad on iPad) in Settings: moving the pointer with the trackpad near an edge of the picture then moves the picture to keep the pointer in view, and zooming in slows the trackpad’s pointer movement in proportion, for finer control.</p>
+
+  <h2 id="ipad-upright">The picture takes half of your iPad held upright</h2>
+  <p>Held upright, your iPad shows your Mac’s picture in the top half of the screen, with Sill’s buttons, keys and trackpad in the bottom half. To give the picture more room:</p>
+  <ol>
+    <li>Turn your iPad on its side, and the picture gets the screen, with Sill’s bar beside it.</li>
+    <li>Or open Settings while you stream and tap Full Screen, upright or on its side: only the picture shows (<a href="#full-screen">below</a>).</li>
+  </ol>
+  <p>You can also pinch the picture to zoom it.</p>
 
   <h2 id="full-screen">Hiding Sill’s controls</h2>
   <p>To give your Mac’s picture the whole screen, open Settings while you stream and tap Full Screen. Sill’s controls hide, and only the picture shows. To bring them back, swipe in from the left edge of the screen, or shake your iPhone or iPad: Shake to Show Controls is under Full Screen in Settings, and is on unless you turn it off. While the controls are hidden, a drag that starts at the left edge and goes right brings them back and doesn’t reach your Mac.</p>
